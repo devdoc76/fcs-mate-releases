@@ -35,12 +35,12 @@
     <td align="center" valign="top" width="33%">
       <img src="images/tile-3d-contour.png" alt="3D contour plot" width="250"><br>
       <b>3D plots</b><br>
-      3D contour and 3D dot plots you can rotate, export as .glb or .obj
+      3D contour and 3D dot plots you can rotate, export as .glb or .obj (every part its own object with its own material, ready for Blender)
     </td>
     <td align="center" valign="top" width="33%">
       <img src="images/tile-histogram.png" alt="Histogram with a range gate" width="250"><br>
       <b>Histograms</b><br>
-      With range gates and statistics if required
+      With range gates, statistics and overlays of other populations or files
     </td>
   </tr>
 </table>
@@ -57,6 +57,8 @@
       <b>Gating that keeps up with you</b>
       <ul>
         <li>Polygon, rectangle, quadrant and range gates</li>
+        <li>Auto gate: move over a population and its outline follows the cursor (about ten vertices), scroll to scale it, click to keep it</li>
+        <li>Edit polygons in place: Shift-click a line to add a vertex, Alt-click a vertex to remove it, Alt while scaling grows from the centre</li>
         <li>Gate hierarchy and layer order, custom colors, inverted gates</li>
         <li>Events, % of total, % of parent, % of grandparent and MFI (or median) in the hierarchy and inside the plot</li>
       </ul>
@@ -66,7 +68,8 @@
         <li>Manual compensation with a live preview</li>
         <li>Save, load, copy and paste protocols</li>
         <li>Open several FCS files, merge tubes into one, anonymize files</li>
-        <li>Export as PNG, JPEG, TIFF (up to 1200 dpi) or SVG</li>
+        <li>Histogram overlays, also turned into 3D (drag the plot) and exported as a 3D model</li>
+        <li>Export as PNG, JPEG, TIFF (up to 1200 dpi) or SVG, histograms with overlays come with a legend</li>
         <li>Light and dark theme</li>
       </ul>
     </td>
